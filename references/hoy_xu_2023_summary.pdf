@@ -1,0 +1,14 @@
+# 📘 Article Summary: Hoy & Xu (2023)
+
+Hoy and Xu (2023) explore the **challenges and solutions** in agile software requirements engineering (ASRE) through a structured literature review. Their study identifies key obstacles such as **unclear stakeholder expectations**, **frequent requirement changes**, and **traceability issues**. The authors argue that despite Agile’s flexibility, these problems persist due to lack of documentation and coordination among stakeholders.
+
+They propose a **conceptual framework** addressing these challenges, emphasizing the need for improved **stakeholder engagement**, **continuous validation**, and **visual modeling** tools to support requirement traceability. Their work is particularly relevant to academic and real-world systems that evolve rapidly — like our Railway Management System — where collaboration and user-centered design are key.
+
+> “A major challenge in agile requirements engineering is avoiding redundancy while maintaining traceability across diverse requirement artifacts.”  
+> *(Hoy & Xu, 2023, p. 11)*
+
+---
+
+## 📚 Reference (APA Style)
+
+Hoy, Z., & Xu, M. (2023). Agile software requirements engineering challenges–solutions: A conceptual framework from systematic literature review. *Information, 14*(6), 322. https://doi.org/10.3390/info14060322
