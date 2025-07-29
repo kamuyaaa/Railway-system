@@ -1,15 +1,22 @@
-# Railway-system
+# 🚆 Railway Management System – Software Requirements Engineering Project
 
-This is a group academic project for performing Software Requirements Engineering on a Railway Management System.
+This project documents the software requirements engineering process for a **Railway Management System**. It includes user stories, diagrams, model evaluation, and academic references based on agile methodologies.
 
-## 📁 Project Structure
+---
 
-- `docs/`: User stories, use case diagram, context diagram, and model analysis
-- `backend/`: Placeholder for server-side logic (Node.js, Flask, etc.)
-- `frontend/`: HTML/CSS interface or wireframes
-- `references/`: Academic resources (e.g., journal articles)
+## 📁 Folder Structure
 
-## 👥 Group Members
+| Folder         | Description                                               |
+|----------------|-----------------------------------------------------------|
+| `docs/`        | Contains user stories, diagrams, and model evaluations    |
+| `backend/`     | Placeholder for backend implementation (e.g., server.js)  |
+| `frontend/`    | Placeholder for frontend UI                               |
+| `references/`  | Academic journal article summary (APA style)              |
+| `project-plan/`| Group project plan document                               |
+
+---
+
+## 👥 Team Members
 
 | Name               | Admission Number |
 |--------------------|------------------|
@@ -20,21 +27,32 @@ This is a group academic project for performing Software Requirements Engineerin
 | Maria Ambani       | 669959           |
 | Kipkorir Kibet     | 669747           |
 
-## 📄 Key Deliverables
+---
 
-- User stories
-- Use case diagram
-- Context diagram
-- Model evaluation (atomicity, independence)
-- Journal article summary (APA citation)
+## 📄 Key Files
 
-## 📚 Academic Source
+- [📘 User Stories](docs/user-stories.md)
+- [📊 Use Case Diagram](docs/use-case-diagram.png)
+- [🔁 Context Diagram](docs/context-diagram.png)
+- [🧠 Model Evaluation & Article Summary](docs/model-evaluation.md)
+- [📝 Project Plan (Word Doc)](project-plan/GROUP%20PROJECT%20PLAN%20DRAFT%5B2%5D.docx)
 
-Hoy, Z., & Xu, M. (2023). *Agile software requirements engineering challenges–solutions: A conceptual framework from systematic literature review*. *Information, 14*(6), 322. https://doi.org/10.3390/info14060322
+---
+
+## 📚 Reference
+
+Hoy, Z., & Xu, M. (2023). *Agile software requirements engineering challenges–solutions: A conceptual framework from systematic literature review*. Information, 14(6), 322. [https://doi.org/10.3390/info14060322](https://doi.org/10.3390/info14060322)
+
+---
 
 ## ✅ Status
 
 - [x] Folder structure created  
-- [ ] User stories written  
-- [ ] Diagrams uploaded  
-- [ ] Report compiled  
+- [x] User stories written  
+- [x] Use case & context diagrams added  
+- [x] Academic reference summarized  
+- [x] Project uploaded to GitHub ✅
+
+---
+
+> Powered by Git, VS Code & good teamwork 💻✨
