@@ -50,4 +50,3 @@ This document outlines user stories to guide system design, focusing on the need
 
 - **US11**  
   *As the system, I want to log all user actions, so that any suspicious activity can be tracked.*
-
